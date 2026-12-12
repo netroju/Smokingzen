@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211712">
+  <meta name="description" content="Smoking Zen — кальян-лаундж в Химках. Авторские миксы, кухня, чай и лимонады. Ежедневно с 15:00 до 03:00. Зелёная улица, 5.">
+  <title>Smoking Zen — кальян-лаундж в Химках</title>
+  <link rel="icon" href="assets/images/logo.webp" type="image/webp">
+  <link rel="preload" href="assets/images/gallery/gallery-14.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/data/site-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 3 2.75 5.57 6.15.9-4.45 4.33 1.05 6.12L12 17.03l-5.5 2.89 1.05-6.12L3.1 9.47l6.15-.9L12 3Z"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M8.4 3.5 10 7.8 7.8 9.4c1.1 2.8 3.3 5 6.1 6.2l1.7-2.2 4.3 1.6c.5.2.8.7.7 1.3-.4 2.4-2.1 4.2-4.5 4.2C9.4 20.5 3.5 14.6 3.5 8c0-2.4 1.8-4.1 4.2-4.5.2 0 .5 0 .7 0Z"/></symbol>
+    <symbol id="icon-telegram" viewBox="0 0 24 24"><path d="m21 4-3 16-6-5-4 3 .5-5.5L21 4Z"/><path d="M8.5 12.5 18 7 12 15"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M5 8h14M5 16h14"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></symbol>
+    <symbol id="icon-game" viewBox="0 0 24 24"><path d="M8 7h8a6 6 0 0 1 5.7 7.8l-1 3a2.5 2.5 0 0 1-4.1 1L14.5 17h-5l-2.1 1.8a2.5 2.5 0 0 1-4.1-1l-1-3A6 6 0 0 1 8 7Z"/><path d="M7 10v4M5 12h4M16.5 11.5h.01M18.5 13.5h.01"/></symbol>
+    <symbol id="icon-mic" viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="13" rx="4"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></symbol>
+    <symbol id="icon-paw" viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4"/><circle cx="5.5" cy="10" r="2"/><circle cx="9.5" cy="5.5" r="2"/><circle cx="14.5" cy="5.5" r="2"/><circle cx="18.5" cy="10" r="2"/></symbol>
+    <symbol id="icon-parking" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></symbol>
+    <symbol id="icon-screen" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="3"/><path d="M8 22h8M12 18v4"/></symbol>
+    <symbol id="icon-leaf" viewBox="0 0 24 24"><path d="M20 4C10 4 4 8 4 15c0 3 2 5 5 5 7 0 11-6 11-16Z"/><path d="M4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top" aria-label="Smoking Zen — на главную">
+      <img src="assets/images/logo.webp" alt="" width="46" height="46">
+      <span class="brand__text">SMOKING <strong>ZEN</strong><small>кальян-лаундж · Химки</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Основная навигация">
+      <a href="#menu">Меню</a><a href="#atmosphere">Атмосфера</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+    </nav>
+    <button class="button button--gold header-booking" type="button" data-booking>Забронировать <svg><use href="#icon-arrow-up"/></svg></button>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav"><svg><use href="#icon-menu"/></svg></button>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+    <a href="#menu">Меню <svg><use href="#icon-arrow-up"/></svg></a>
+    <a href="#atmosphere">Атмосфера <svg><use href="#icon-arrow-up"/></svg></a>
+    <a href="#reviews">Отзывы <svg><use href="#icon-arrow-up"/></svg></a>
+    <a href="#contacts">Контакты <svg><use href="#icon-arrow-up"/></svg></a>
+    <button class="button button--gold" type="button" data-booking>Забронировать стол</button>
+  </nav>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero__media" id="hero-media" src="assets/images/gallery/gallery-14.webp" alt="Интерьер Smoking Zen с мягким светом и кальянами" fetchpriority="high">
+      <div class="hero__shade" aria-hidden="true"></div><div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__eyebrow glass-dark"><span class="status-dot"></span> Открыто ежедневно · 15:00—03:00</div>
+        <h1 id="hero-title">Выдохни.<br><span>Ты в Zen.</span></h1>
+        <p>Кальян-лаундж, где мягкий свет встречается с авторскими миксами, а вечер не нужно никуда торопить.</p>
+        <div class="hero__actions">
+          <button class="button button--gold button--large" type="button" data-booking>Забронировать стол <svg><use href="#icon-arrow"/></svg></button>
+          <a class="button button--glass button--large" href="#menu">Смотреть меню</a>
+        </div>
+        <div class="hero__note"><span>18+</span> Только для совершеннолетних гостей</div>
+      </div>
+      <div class="container hero__bottom">
+        <div class="hero-facts glass-dark">
+          <a class="hero-fact" href="https://yandex.ru/maps/org/smoking_zen/196547368694/reviews/" target="_blank" rel="noopener"><span class="hero-fact__icon"><svg><use href="#icon-star"/></svg></span><span><strong>5,0 <small>★★★★★</small></strong><small>352 оценки на Яндекс Картах</small></span></a>
+          <a class="hero-fact" href="https://yandex.ru/maps/org/smoking_zen/196547368694/" target="_blank" rel="noopener"><span class="hero-fact__icon"><svg><use href="#icon-pin"/></svg></span><span><strong>Химки, Зелёная, 5</strong><small>2 этаж · бесплатная парковка</small></span></a>
+          <button class="hero-fact hero-fact--button" type="button" data-booking><span class="hero-fact__icon"><svg><use href="#icon-calendar"/></svg></span><span><strong>Ваш вечер — наш стол</strong><small>Бронирование в Telegram</small></span><svg class="hero-fact__arrow"><use href="#icon-arrow-up"/></svg></button>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Прокрутить к описанию"><span></span></a>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="container intro__grid">
+        <div class="intro__copy" data-reveal>
+          <div class="eyebrow"><span>01</span> Философия отдыха</div>
+          <h2>Вечер, который<br>не хочется<br><em>торопить.</em></h2>
+          <p class="lead">Приглушённый свет, глубокие кресла и древесные оттенки. Здесь можно собраться с друзьями, поужинать или просто остаться наедине со своими мыслями.</p>
+          <div class="intro__points">
+            <div><svg><use href="#icon-leaf"/></svg><span><strong>Миксы под ваше настроение</strong><small>Кальянный мастер подберёт вкус и крепость</small></span></div>
+            <div><svg><use href="#icon-game"/></svg><span><strong>Больше, чем кальян</strong><small>Кухня, чайная карта, игры и караоке</small></span></div>
+          </div>
+        </div>
+        <div class="intro__visual" data-reveal>
+          <div class="intro__image-main"><img src="assets/images/gallery/gallery-04.webp" alt="Основной зал Smoking Zen" loading="lazy" width="1280" height="960"></div>
+          <div class="intro__image-small"><img src="assets/images/gallery/gallery-12.webp" alt="Деталь интерьера Smoking Zen" loading="lazy" width="960" height="1280"></div>
+          <div class="floating-note glass-light"><span class="floating-note__mark">“</span><p>Очень красивый и уютный интерьер, приятная атмосфера</p><small>из отзывов гостей</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container promo" aria-label="Специальное предложение" data-reveal>
+      <div class="promo__badge"><span>−15%</span><small>студентам</small></div>
+      <div class="promo__copy"><span class="eyebrow eyebrow--light">Особое настроение — особые условия</span><h2>Учёба может подождать.<br>Хороший вечер — нет.</h2><p>Покажите студенческий билет или личный кабинет института / колледжа при оплате.</p></div>
+      <button class="button button--outline-light" type="button" data-booking>Забронировать <svg><use href="#icon-arrow-up"/></svg></button>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div><div class="eyebrow"><span>02</span> Кухня и бар</div><h2>Попробуйте<br><em>своё настроение.</em></h2></div>
+          <p>От римской пиццы и пасты до ароматных чаёв и освежающих лимонадов. Всё, чтобы продлить удовольствие.</p>
+        </div>
+        <div class="menu-toolbar" data-reveal>
+          <label class="menu-search" for="menu-search-input"><svg><use href="#icon-search"/></svg><input id="menu-search-input" type="search" placeholder="Найти в меню" autocomplete="off"><button id="menu-search-clear" type="button" aria-label="Очистить поиск" hidden><svg><use href="#icon-close"/></svg></button></label>
+          <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Категории меню"></div>
+        </div>
+        <div class="menu-meta"><p id="menu-status" aria-live="polite"></p><span>Цены указаны в рублях</span></div>
+        <div class="menu-grid" id="menu-grid"></div>
+        <div class="menu-empty" id="menu-empty" hidden><span>Ничего не нашли</span><p>Попробуйте другое название или выберите категорию.</p><button class="button button--dark" id="menu-reset" type="button">Показать всё меню</button></div>
+        <p class="menu-disclaimer">Меню и фотографии предоставлены заведением на Яндекс Картах. Наличие позиций и актуальные цены уточняйте у администратора.</p>
+      </div>
+    </section>
+
+    <section class="atmosphere section" id="atmosphere">
+      <div class="container">
+        <div class="section-heading section-heading--dark" data-reveal>
+          <div><div class="eyebrow eyebrow--light"><span>03</span> Внутри Smoking Zen</div><h2>Свет приглушён.<br><em>Впечатления — нет.</em></h2></div>
+          <p>Тёплое дерево, мягкие фактуры и золотые акценты. Загляните внутрь до визита.</p>
+        </div>
+        <div class="gallery-grid" id="gallery-grid" data-reveal></div>
+        <div class="gallery-footer"><span>16 фотографий · интерьер и атмосфера</span><button class="button button--outline-light" id="show-gallery" type="button">Смотреть все фото <svg><use href="#icon-arrow-up"/></svg></button></div>
+        <div class="amenities" data-reveal>
+          <div class="amenity"><svg><use href="#icon-game"/></svg><span><strong>Игровые приставки</strong><small>и настольные игры</small></span></div>
+          <div class="amenity"><svg><use href="#icon-mic"/></svg><span><strong>Караоке</strong><small>для громких вечеров</small></span></div>
+          <div class="amenity"><svg><use href="#icon-screen"/></svg><span><strong>Спортивные трансляции</strong><small>на больших экранах</small></span></div>
+          <div class="amenity"><svg><use href="#icon-paw"/></svg><span><strong>Pet friendly</strong><small>можно с питомцем</small></span></div>
+          <div class="amenity"><svg><use href="#icon-parking"/></svg><span><strong>Бесплатная парковка</strong><small>рядом с заведением</small></span></div>
+          <div class="amenity"><svg><use href="#icon-leaf"/></svg><span><strong>Можно с ноутбуком</strong><small>для спокойной работы</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="reviews__top" data-reveal>
+          <div><div class="eyebrow"><span>04</span> Говорят гости</div><h2>К нам возвращаются.<br><em>Нас советуют.</em></h2></div>
+          <a class="rating-card glass-light" href="https://yandex.ru/maps/org/smoking_zen/196547368694/reviews/" target="_blank" rel="noopener"><strong>5,0</strong><span><span class="stars">★★★★★</span><b>352 оценки · 188 отзывов</b><small>Смотреть на Яндекс Картах <svg><use href="#icon-arrow-up"/></svg></small></span></a>
+        </div>
+        <div class="reviews__grid">
+          <article class="review-card" data-reveal><div class="review-card__top"><span class="review-avatar">GS</span><span><strong>G S</strong><small>Дегустатор · 5 <b>★</b></small></span><span class="review-quote">“</span></div><p>Лучшая кальянная на районе. Прикольная атмосфера и очень быстрое обслуживание, без долгого ожидания. Очень понравился чай с чабрецом.</p><a href="https://yandex.ru/maps/org/smoking_zen/196547368694/reviews/" target="_blank" rel="noopener">Яндекс Карты <svg><use href="#icon-arrow-up"/></svg></a></article>
+          <article class="review-card review-card--accent" data-reveal><div class="review-card__top"><span class="review-avatar">ВВ</span><span><strong>Влад Ведьмаков</strong><small>Знаток города · 5 <b>★</b></small></span><span class="review-quote">“</span></div><p>Кальянные мастера приятно удивляют неожиданными сочетаниями. Еда вкусная, а восхитительные чаи преподносятся как для небольшой чайной церемонии.</p><a href="https://yandex.ru/maps/org/smoking_zen/196547368694/reviews/" target="_blank" rel="noopener">Яндекс Карты <svg><use href="#icon-arrow-up"/></svg></a></article>
+          <article class="review-card" data-reveal><div class="review-card__top"><span class="review-avatar">ГМ</span><span><strong>Гамлет Матевосян</strong><small>Знаток города · 5 <b>★</b></small></span><span class="review-quote">“</span></div><p>Очень красивый и уютный новый интерьер, приятная атмосфера и любезный персонал. Отличное место, где можно и отдохнуть, и спокойно поработать.</p><a href="https://yandex.ru/maps/org/smoking_zen/196547368694/reviews/" target="_blank" rel="noopener">Яндекс Карты <svg><use href="#icon-arrow-up"/></svg></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contacts">
+      <div class="container">
+        <div class="contact-shell" data-reveal>
+          <div class="contact-info">
+            <div class="eyebrow eyebrow--light"><span>05</span> Мы рядом</div>
+            <h2>Оставьте день<br>за дверью.<br><em>Входите в Zen.</em></h2>
+            <div class="contact-list">
+              <a href="https://yandex.ru/maps/org/smoking_zen/196547368694/" target="_blank" rel="noopener"><svg><use href="#icon-pin"/></svg><span><strong>Химки, Зелёная улица, 5</strong><small>2 этаж · построить маршрут</small></span><svg class="contact-list__arrow"><use href="#icon-arrow-up"/></svg></a>
+              <div><svg><use href="#icon-clock"/></svg><span><strong>Ежедневно, 15:00—03:00</strong><small>Без выходных и перерывов</small></span></div>
+              <a href="tel:+79258480176"><svg><use href="#icon-phone"/></svg><span><strong>+7 (925) 848-01-76</strong><small>Позвонить администратору</small></span><svg class="contact-list__arrow"><use href="#icon-arrow-up"/></svg></a>
+            </div>
+            <div class="contact-actions"><button class="button button--gold button--large" type="button" data-booking>Забронировать стол <svg><use href="#icon-arrow"/></svg></button><a class="button button--glass button--large" href="https://t.me/smoking_khimki_bot" target="_blank" rel="noopener"><svg><use href="#icon-telegram"/></svg> Telegram-бот</a></div>
+          </div>
+          <div class="contact-map">
+            <img class="contact-map__image" src="assets/images/map.webp" alt="Карта: Smoking Zen на Зелёной улице, 5 в Химках" loading="lazy" width="1200" height="1000">
+            <span class="map-attribution">Карта © Яндекс</span>
+            <a class="map-route glass-light" href="https://yandex.ru/maps/org/smoking_zen/196547368694/" target="_blank" rel="noopener"><svg><use href="#icon-pin"/></svg><span><strong>Построить маршрут</strong><small>Открыть в Яндекс Картах</small></span><svg><use href="#icon-arrow-up"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__top">
+      <a class="brand brand--footer" href="#top"><img src="assets/images/logo.webp" alt="" width="58" height="58"><span class="brand__text">SMOKING <strong>ZEN</strong><small>кальян-лаундж · Химки</small></span></a>
+      <p>Место, где можно выдохнуть.</p>
+      <div class="footer__links"><a href="#menu">Меню</a><a href="#atmosphere">Фото</a><a href="#contacts">Контакты</a><a href="https://t.me/smoking_khimki_manager" target="_blank" rel="noopener">Telegram</a></div>
+    </div>
+    <div class="container footer__bottom"><span>© 2026 Smoking Zen</span><a href="https://yandex.ru/maps/org/smoking_zen/196547368694/" target="_blank" rel="noopener">Источник меню и фото: Яндекс Карты</a><strong>18+</strong></div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Галерея Smoking Zen" hidden>
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__panel">
+      <div class="lightbox__header"><span>SMOKING ZEN · ГАЛЕРЕЯ</span><button class="icon-button" type="button" data-lightbox-close aria-label="Закрыть галерею"><svg><use href="#icon-close"/></svg></button></div>
+      <div class="lightbox__stage"><img id="lightbox-image" src="" alt=""><button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" type="button" aria-label="Предыдущее фото"><svg><use href="#icon-chevron"/></svg></button><button class="lightbox__nav" id="lightbox-next" type="button" aria-label="Следующее фото"><svg><use href="#icon-chevron"/></svg></button></div>
+      <div class="lightbox__caption"><span id="lightbox-tag"></span><span id="lightbox-counter"></span></div>
+      <div class="lightbox__thumbs" id="lightbox-thumbs"></div>
+    </div>
+  </div>
+
+  <div class="booking-modal" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-title" hidden>
+    <div class="booking-modal__backdrop" data-booking-close></div>
+    <div class="booking-card">
+      <button class="icon-button booking-card__close" type="button" data-booking-close aria-label="Закрыть окно бронирования"><svg><use href="#icon-close"/></svg></button>
+      <div class="booking-card__brand"><img src="assets/images/logo.webp" alt="" width="54" height="54"><span>Ваш вечер начинается здесь</span></div>
+      <h2 id="booking-title">Забронировать стол</h2>
+      <p>Заполните детали — мы скопируем их и откроем чат с менеджером в Telegram.</p>
+      <form id="booking-form">
+        <div class="form-row"><label><span>Имя</span><input name="name" type="text" placeholder="Как к вам обращаться" required autocomplete="name"></label><label><span>Телефон</span><input name="phone" type="tel" placeholder="+7 999 000-00-00" required autocomplete="tel"></label></div>
+        <div class="form-row form-row--three">
+          <label><span>Дата</span><input name="date" id="booking-date" type="date" required></label>
+          <label><span>Время</span><select name="time" required><option value="18:00">18:00</option><option value="19:00">19:00</option><option value="20:00" selected>20:00</option><option value="21:00">21:00</option><option value="22:00">22:00</option><option value="23:00">23:00</option><option value="00:00">00:00</option><option value="01:00">01:00</option></select></label>
+          <label><span>Гости</span><select name="guests" required><option value="1">1 гость</option><option value="2" selected>2 гостя</option><option value="3">3 гостя</option><option value="4">4 гостя</option><option value="5">5 гостей</option><option value="6+">6 и более</option></select></label>
+        </div>
+        <button class="button button--gold button--large booking-submit" type="submit"><svg><use href="#icon-telegram"/></svg> Продолжить в Telegram <svg><use href="#icon-arrow"/></svg></button>
+      </form>
+      <div class="booking-card__alternative"><span>Или сразу позвоните</span><a href="tel:+79258480176">+7 (925) 848-01-76</a></div>
+      <small class="booking-card__note">Бронь считается подтверждённой после ответа администратора.</small>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden><svg><use href="#icon-check"/></svg><span></span></div>
+  <div class="mobile-cta glass-dark"><a href="#menu"><svg><use href="#icon-search"/></svg><span>Меню</span></a><a href="tel:+79258480176"><svg><use href="#icon-phone"/></svg><span>Позвонить</span></a><button type="button" data-booking><svg><use href="#icon-calendar"/></svg><span>Стол</span></button></div>
+</body>
+</html>
